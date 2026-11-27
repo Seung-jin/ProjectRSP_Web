@@ -1,0 +1,164 @@
+<linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="LSJ.UI.UIDirectionSequentialScrollItem" preserve="all" />
+    <type fullname="LSJ.UI.UITypeSetting" preserve="all" />
+    <type fullname="ProjectRSP.Background.ParallaxBackground" preserve="all" />
+    <type fullname="ProjectRSP.Background.ParallaxLayer" preserve="all" />
+    <type fullname="ProjectRSP.Battle.BattleChoiceRow" preserve="all" />
+    <type fullname="ProjectRSP.Battle.BattleInfoSection" preserve="all" />
+    <type fullname="ProjectRSP.Battle.SlotBattleInfoHandCard" preserve="all" />
+    <type fullname="ProjectRSP.Battle.SlotDragEffectCard" preserve="all" />
+    <type fullname="ProjectRSP.Battle.SlotEffectCard" preserve="all" />
+    <type fullname="ProjectRSP.Battle.SlotHandCard" preserve="all" />
+    <type fullname="ProjectRSP.Battle.SlotPickHandCard" preserve="all" />
+    <type fullname="ProjectRSP.Battle.SlotSetHandCard" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIBattleChoice" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIBattleEffectCard" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIBattleHealthBar" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIBattleInfo" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIBattlePresentation" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIBattlePresentationCard" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIBattleResult" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIBattleRoundResult" preserve="all" />
+    <type fullname="ProjectRSP.Battle.UIPickHandCard" preserve="all" />
+    <type fullname="ProjectRSP.Card.EffectCardModel" preserve="all" />
+    <type fullname="ProjectRSP.Card.HandCardModel" preserve="all" />
+    <type fullname="ProjectRSP.Common.DifficultyRow" preserve="all" />
+    <type fullname="ProjectRSP.Common.UIConfirm" preserve="all" />
+    <type fullname="ProjectRSP.Common.UIDifficultySelect" preserve="all" />
+    <type fullname="ProjectRSP.Enemy.EnemyEffectCardPoolModel" preserve="all" />
+    <type fullname="ProjectRSP.Enemy.EnemyHandCardPoolModel" preserve="all" />
+    <type fullname="ProjectRSP.Resource.SlotItemReward" preserve="all" />
+    <type fullname="ProjectRSP.Resource.UIItemReward" preserve="all" />
+    <type fullname="ProjectRSP.Resource.UIPickReward" preserve="all" />
+    <type fullname="ProjectRSP.Reward.RewardTableModel" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.ObjLife" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeMapBattleEvent" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeMapEventWeightProfile" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeMapModel" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeMapRestEvent" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeMapShopEvent" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeMapThemeEvent" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.ShopTableModel" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.ThemeEventDefaultView" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.UIRoguelikeMap" preserve="all" />
+    <type fullname="ProjectRSP.Roguelike.UIThemeEvent" preserve="all" />
+    <type fullname="ProjectRSP.Shop.ShopProductTableModel" preserve="all" />
+    <type fullname="ProjectRSP.Shop.SlotShop" preserve="all" />
+    <type fullname="ProjectRSP.Shop.UIShop" preserve="all" />
+    <type fullname="ProjectRSP.Theme.ThemeModel" preserve="all" />
+    <type fullname="LSJ.UI.UITypeSetting/UITypeSettingGameObject" preserve="nothing" serialized="true" />
+    <type fullname="LSJ.UI.UITypeSetting/UITypeSettingInfo" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Effect.EffectData" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Enemy.EnemyEffectCardPoolEntry" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Enemy.EnemyHandCardPoolEntry" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Reward.RewardData" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Reward.RewardPoolWeight" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.BattleChoiceOption" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.BattleEventScoreReward" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.BattleGradeData" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.BetBattleSetup" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.EscalatingBattleStage" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.FixedHandsBattleOutcome" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.FixedHandsBattleSetup" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeFixedMapNode" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeMapEventWeight" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeMapTreasureEventWeight" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.RoguelikeShopData" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.WeightedEnemyEffectCardPool" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Roguelike.WeightedEnemyHandCardPool" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Shop.ShopProductEntry" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Theme.DwarfMineEventData" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Theme.HunterTradeEventData" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Theme.MirrorQuestionGimmick" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Theme.MirrorWorldGimmick" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Theme.PeddlerEventData" preserve="nothing" serialized="true" />
+    <type fullname="ProjectRSP.Theme.PoisonAppleEventData" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="LoopScrollRect.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.UI.LoopHorizontalScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.LoopScrollRectBase/ScrollRectEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
+    <type fullname="UnityEngine.Color" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Color32" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2Int" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector3" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector4" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Text" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.FontData" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="FavenGames.RogueliteRun">
+    <type fullname="FavenGames.RogueliteRun.NodeTypeWeight" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphValueRecord" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>
